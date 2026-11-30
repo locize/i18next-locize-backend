@@ -11,7 +11,7 @@ const yourOptions = {
   backend: {
     // referenceLng: 'en',
     projectId: '3d0aa5aa-4660-4154-b6d9-907dbef10bb2',
-    apiKey: '3dc91839-ca3e-440d-a1a3-ce52ebfd12e3',
+    apiKey: process.env.LOCIZE_API_KEY,
     cdnType: 'pro'
     // reloadInterval: false,
     // version: 'staging',
@@ -25,7 +25,7 @@ i18next.init(yourOptions)
 
 // const backend = new LocizeBackend({
 //   projectId: '2596e805-2ce2-4e21-9481-ee62202ababd',
-//   apiKey: '3f608f6f-7b4a-4d7f-8374-13dcd31ecf86',
+//   apiKey: process.env.LOCIZE_API_KEY,
 //   // version: 'staging',
 //   // referenceLng -> not needed as will be loaded from API
 // }, (err, opts) => {
