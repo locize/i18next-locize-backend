@@ -17,8 +17,8 @@ i18next.t(key, { defaultValue, tDescription });
 To see i18next-locize-backend in a working app example, you may have a look at:
 
 - [this react-tutorial](https://github.com/locize/react-tutorial) starting from [Step 2](https://github.com/locize/react-tutorial#step-2---use-the-locize-cdn)
-- [this guide](https://www.locize.com/blog/react-i18next) starting from the step of [replacing i18next-http-backend with i18next-locize-backend](https://www.locize.com/blog/react-i18next#how-look)
-- [this Angular blog post](https://locize.com/blog/angular-i18next) [introducing i18next-locize-backend](https://locize.com/blog/angular-i18next/#how-look)
+- [this guide](https://www.locize.com/blog/react-i18next) starting from the step of [replacing i18next-http-backend with i18next-locize-backend](https://www.locize.com/blog/react-i18next#load-the-translations-from-locize)
+- [this Vue guide](https://www.locize.com/blog/i18next-vue) starting from [loading the translations from Locize](https://www.locize.com/blog/i18next-vue#load-the-translations-from-locize)
 - [the code integration part](https://www.youtube.com/watch?v=TFV_vhJs5DY&t=294s) in this [YouTube video](https://www.youtube.com/watch?v=TFV_vhJs5DY)
 # Troubleshooting
 
