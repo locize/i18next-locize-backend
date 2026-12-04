@@ -35,7 +35,7 @@ It's also recommended to set the `fallbackLng` equal to the source language defi
 
 **Loading translations not working**
 
-Make sure the translations are published, either by having enabled auto publishing for your version or by [manually publishing](https://www.locize.com/docs/how-to-manually-publish-a-specific-version) the version. Alternatively, you can publish via [CLI](https://github.com/locize/locize-cli#publish-version) or directly by consuming the [API](https://www.locize.com/docs/api#publish-version).
+Make sure the translations are published, either by having enabled auto publishing for your version or by [manually publishing](https://www.locize.com/docs/how-to-manually-publish-a-specific-version) the version. Alternatively, you can publish via [CLI](https://github.com/locize/locize-cli#publish-version) or directly by consuming the [API](https://www.locize.com/docs/integration/api#publish-a-version).
 
 In case you're using the private publish mode, make sure you're using the correct api key and are setting the `private` option to `true`.
 
